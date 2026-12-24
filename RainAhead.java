@@ -1,0 +1,42 @@
+///usr/bin/env -S -u TORNADOVM_HOME jbang "$0" "$@" ; exit $?
+//JAVA 25+
+//DESCRIPTION Pick a storm and see eight possible next hours of rain. Java on the GPU: Quarkus, jitNN, TornadoVM
+//DEPS io.quarkus:quarkus-bom:4.0.1@pom
+//DEPS io.quarkus:quarkus-rest-jackson
+//DEPS io.quarkus:quarkus-websockets-next
+//DEPS io.github.beehive-lab:tornado-api:8.3.1-jdk22plus
+//DEPS io.github.beehive-lab:tornado-runtime:8.3.1-jdk22plus
+//DEPS io.github.beehive-lab:tornado-drivers-cuda:8.3.1-jdk22plus
+//DEPS io.github.beehive-lab:tornado-drivers-metal:8.3.1-jdk22plus
+//DEPS io.github.beehive-lab:tornado-cublas:8.3.1-jdk22plus
+//DEPS io.github.beehive-lab:tornado-cudnn:8.3.1-jdk22plus
+//DEPS io.github.beehive-lab:tornado-mlx:8.3.1-jdk22plus
+//DEPS ai.beestream:jitnn-nn:0.3.0
+//SOURCES src/main/java/demo/rain/Archive.java
+//SOURCES src/main/java/demo/rain/Drift.java
+//SOURCES src/main/java/demo/rain/Futures.java
+//SOURCES src/main/java/demo/rain/Grib.java
+//SOURCES src/main/java/demo/rain/Main.java
+//SOURCES src/main/java/demo/rain/Network.java
+//SOURCES src/main/java/demo/rain/Radar.java
+//SOURCES src/main/java/demo/rain/Score.java
+//SOURCES src/main/java/demo/rain/Start.java
+//SOURCES src/main/java/demo/rain/Station.java
+//SOURCES src/main/java/demo/rain/StationApi.java
+//SOURCES src/main/java/demo/rain/StationSocket.java
+//SOURCES src/main/java/demo/rain/Storm.java
+//SOURCES src/main/java/demo/rain/Training.java
+//FILES META-INF/resources/app.js=src/main/resources/META-INF/resources/app.js
+//FILES META-INF/resources/index.html=src/main/resources/META-INF/resources/index.html
+//FILES META-INF/resources/map.json=src/main/resources/META-INF/resources/map.json
+//FILES META-INF/resources/style.css=src/main/resources/META-INF/resources/style.css
+//FILES application.properties=src/main/resources/application.properties
+//FILES rain.safetensors=src/main/resources/rain.safetensors
+//FILES storms/alabama=src/main/resources/storms/alabama
+//FILES storms/carolina=src/main/resources/storms/carolina
+//FILES storms/florida=src/main/resources/storms/florida
+//FILES code/Futures.java=src/main/java/demo/rain/Futures.java
+//FILES code/Drift.java=src/main/java/demo/rain/Drift.java
+//FILES code/Network.java=src/main/java/demo/rain/Network.java
+//COMPILE_OPTIONS -parameters
+//RUNTIME_OPTIONS --enable-native-access=ALL-UNNAMED -XX:MaxDirectMemorySize=16g
