@@ -90,7 +90,7 @@
             </resource>
             <!-- the page shows these sources -->
             <resource>
-                <directory>src/main/java/demo/wind</directory>
+                <directory>src/main/java/demo/rain</directory>
                 <targetPath>code</targetPath>
                 <includes>
                     <include>Futures.java</include>
