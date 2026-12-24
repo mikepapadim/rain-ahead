@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rain Ahead</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 3c5 8 9 12 9 17a9 9 0 0 1-18 0c0-5 4-9 9-17z' fill='%2338d6ee'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" aria-label="Map of the United States with rain"></canvas>
+<div id="cities" aria-hidden="true"></div>
+<header>
+  <h1>Rain Ahead</h1>
+  <p id="where">Reading the radar</p>
+  <p id="says" aria-live="polite"></p>
+  <div id="bars" aria-hidden="true"></div>
+  <p id="hint">Click a place in the frame to ask about it. Click outside to move the frame.</p>
+</header>
+<aside>
+  <h2>Eight possible next hours</h2>
+  <div id="tiles"></div>
+  <div id="looks">
+    <button id="chance" title="How many of the eight futures bring rain">Chance of rain</button>
+    <button id="came" title="What the radar saw later">What really came</button>
+  </div>
+</aside>
+<footer>
+  <div id="time">
+    <button id="play" aria-label="Play or pause">❚❚</button>
+    <div id="track" role="slider" tabindex="0" aria-label="Time" aria-valuemin="-30" aria-valuemax="60" aria-valuenow="0"><i id="past"></i><i id="ahead"></i><b id="knob"></b><span id="now">now</span></div>
+    <output id="clock"></output>
+  </div>
+  <nav>
+    <span id="storms"></span>
+    <button id="live"><i></i>Right now</button>
+    <button id="far">Whole country</button>
+    <button id="again">Imagine again</button>
+    <button id="show-code">Show the code</button>
+  </nav>
+  <p id="facts"><span id="server"></span><span id="speed"></span></p>
+  <p id="small">Radar: NOAA MRMS. The height of a cloud here is how hard it rains, not how high it is. A demo, not a weather service.</p>
+</footer>
+<dialog id="code"><nav id="code-tabs"></nav><button id="close" aria-label="Close">×</button><pre></pre></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "catalogs": {},
+  "aliases": {
+    "rain": {
+      "script-ref": "RainAhead.java",
+      "description": "Pick a storm and see eight possible next hours of rain. Java on the GPU: Quarkus, jitNN, TornadoVM"
+    }
+  },
+  "templates": {}
+}
